@@ -6,14 +6,14 @@
 ![SHAP](https://img.shields.io/badge/SHAP-Explainability-green?style=flat)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-Notebook-orange?style=flat&logo=googlecolab)
 
-> **DS 3003 / ST 3082 — Data Analysis Project 03 | University of Colombo**  
-> Group 05 — Vidura Gunawardana · Dinusha Priyashan · Manushi Pathirana
+> **DS 3003 / ST 3082 - Data Analysis Project 03 | University of Colombo**  
+> Group 05 - Vidura Gunawardana · Dinusha Priyashan · Manushi Pathirana
 
 ---
 
 ## 📌 Project Overview
 
-Modern ride-hailing platforms such as Uber and Lyft rely on **dynamic pricing** to balance real-time demand and supply. This project transitions a ride-sharing service from a **static, duration-only pricing model** to a **smart, data-driven dynamic pricing system** that responds to real-time market conditions.
+Modern ride-hailing platforms rely on **dynamic pricing** to balance real-time demand and supply. This project transitions a ride-sharing service from a **static, duration-only pricing model** to a **smart, data-driven dynamic pricing system** that responds to real-time market conditions.
 
 Two key outcomes were modelled:
 - 💰 **Adjusted Ride Cost** - predicted fare based on dynamic demand-supply conditions
@@ -35,11 +35,13 @@ Two key outcomes were modelled:
 ## ⚙️ Methodology
 
 ### 1. Data Preprocessing
-- Checked for missing values, duplicates, and data type issues — none found
+- Checked for missing values, duplicates, and data type issues -  none found
 - All variables were in appropriate formats for modelling
 
 ### 2. Feature Engineering
 Two custom response variables were engineered:
+> 📖 Reference: [Dynamic Pricing Strategy using Python | Aman Kharwal](https://amanxai.com/2023/06/26/dynamic-pricing-strategy-using-python/#google_vignette)
+
 
 **Adjusted Ride Cost:**
 ```
@@ -67,7 +69,7 @@ Demand and Supply Multipliers were derived from the 25th and 75th percentiles of
 - GVIF values ranged 1–4 - multicollinearity not a significant issue
 
 ### 6. Exploratory Data Analysis
-- **Expected Ride Duration** — strongest positive predictor of fare (Spearman ρ = 0.745)
+- **Expected Ride Duration** - strongest positive predictor of fare (Spearman ρ = 0.745)
 - **Vehicle Type** -  significant impact; Premium rides cost more (p = 0.008)
 - **Number of Drivers** - strong negative relationship with profit percentage
 - Location Category, Customer Loyalty Status, and Time of Booking showed no statistically significant effect
