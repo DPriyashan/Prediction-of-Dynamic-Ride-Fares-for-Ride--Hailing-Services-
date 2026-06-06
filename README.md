@@ -145,6 +145,14 @@ A live web dashboard providing:
 
 ---
 
+## 💻 Google Colab Notebook
+ 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1ixmNf58mEoJwoM9Hw_xfiXoJ_GZI6ajj?usp=sharing)
+ 
+Click the badge above to open and run the full project notebook in Google Colab.
+
+---
+
 ## 📁 Repository Structure
 
 ```
