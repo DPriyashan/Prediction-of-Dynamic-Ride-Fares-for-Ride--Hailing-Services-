@@ -16,8 +16,8 @@
 Modern ride-hailing platforms such as Uber and Lyft rely on **dynamic pricing** to balance real-time demand and supply. This project transitions a ride-sharing service from a **static, duration-only pricing model** to a **smart, data-driven dynamic pricing system** that responds to real-time market conditions.
 
 Two key outcomes were modelled:
-- 💰 **Adjusted Ride Cost** — predicted fare based on dynamic demand-supply conditions
-- 📈 **Profit Percentage** — percentage change in profit compared to the historical static pricing system
+- 💰 **Adjusted Ride Cost** - predicted fare based on dynamic demand-supply conditions
+- 📈 **Profit Percentage** - percentage change in profit compared to the historical static pricing system
 
 ---
 
@@ -55,21 +55,21 @@ Demand and Supply Multipliers were derived from the 25th and 75th percentiles of
 
 ### 3. Outlier Detection
 - **Univariate:** IQR method — retained meaningful outliers reflecting real surge conditions
-- **Multivariate:** Isolation Forest — identified 50 outliers (5%); retained to capture peak market scenarios
+- **Multivariate:** Isolation Forest - identified 50 outliers (5%); retained to capture peak market scenarios
 
 ### 4. Dimensionality Assessment
 - **FAMD** (Factor Analysis for Mixed Data) applied to mixed variable types
-- All 7 components needed to explain 95% variance — all features contribute significantly
-- K-Means clustering showed no strong natural groupings (silhouette scores ~0.10–0.12)
+- All 7 components needed to explain 95% variance -  all features contribute significantly
+- K-Means clustering showed no strong natural groupings (silhouette scores ~0.10 - 0.12)
 
 ### 5. Multicollinearity Analysis
-- Moderate correlation (~0.62) between Number of Riders and Number of Drivers — expected and acceptable
-- GVIF values ranged 1–4 — multicollinearity not a significant issue
+- Moderate correlation (~0.62) between Number of Riders and Number of Drivers - expected and acceptable
+- GVIF values ranged 1–4 - multicollinearity not a significant issue
 
 ### 6. Exploratory Data Analysis
 - **Expected Ride Duration** — strongest positive predictor of fare (Spearman ρ = 0.745)
-- **Vehicle Type** — significant impact; Premium rides cost more (p = 0.008)
-- **Number of Drivers** — strong negative relationship with profit percentage
+- **Vehicle Type** -  significant impact; Premium rides cost more (p = 0.008)
+- **Number of Drivers** - strong negative relationship with profit percentage
 - Location Category, Customer Loyalty Status, and Time of Booking showed no statistically significant effect
 
 ### 7. Modelling Pipeline
